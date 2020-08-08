@@ -1,5 +1,9 @@
 #  現在使用可能なAPI
 
+* [プレーヤー検索](#プレーヤー検索)
+* [ランキング](#ランキング)
+  * [プレーヤーの順位取得](#プレーヤーの順位取得)
+
 ## プレーヤー検索
 
 ### エンドポイント
@@ -64,6 +68,10 @@
 http://w4.minecraftserver.jp/api/ranking/player/b66cc3f6-a045-42ad-b4b8-320f20caf140?types=break,build,playtime,vote
 
 # APIの応答で使用されるデータ構造
+
+* [IPlayer](#IPlayer)
+* [IPlayerRank](#IPlayerRank)
+* [IPlayerData](#IPlayerData)
 
 ## IPlayer
 
