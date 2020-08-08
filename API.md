@@ -16,7 +16,7 @@
 | ---- | ---- | ---- |
 | result_count | 整数 | 結果の総数 |
 | query | 文字列 | 検索クエリ |
-| players | IPlayerの配列 | 検索結果 |
+| players | [IPlayer](#IPlayer)の配列 | 検索結果 |
 
 ## ランキング
 
