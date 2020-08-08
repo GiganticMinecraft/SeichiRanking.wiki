@@ -35,7 +35,7 @@
 | パラメータ名 | 型 | 概要 |
 | ---- | ---- | ---- |
 | result_count | 整数 | 結果の総数 |
-| ranks | IPlayerRankの配列 | ランク順でソートされたランキング配列 |
+| ranks | [IPlayerRank](#IPlayerRank)の配列 | ランク順でソートされたランキング配列 |
 | total_ranked_player | 整数 | ランキングに含まれるプレーヤーの総数 |
 
 　例えば、`/api/ranking?offset=11&limit=5` にGETリクエストを投げると、戻り値は整地量ランキングの11位から15位の情報であることが想定される。  
@@ -55,7 +55,7 @@
 
 | パラメータ名 | 型 | 概要 |
 | ---- | ---- | ---- |
-| ranks | IPlayerRankの配列 | それぞれのランキングでのランクを含んだ配列 |
+| ranks | [IPlayerRank](#IPlayerRank)の配列 | それぞれのランキングでのランクを含んだ配列 |
 
 例えば、`/api/ranking/player/Notch?types=break,build` にリクエストを投げると、戻り値はプレーヤーNotchの整地量/建築量でのランキング情報を返すことが想定される。
 
@@ -86,9 +86,9 @@ http://w4.minecraftserver.jp/api/ranking/player/b66cc3f6-a045-42ad-b4b8-320f20ca
 | ---- | ---- | ---- |
 | rank | 整数 | 順位 |
 | type | 文字列 | ランキングの種類 |
-| data | IPlayerData | ランキング作成時の比較に用いられたPlayerData |
+| data | [IPlayerData](#IPlayerData) | ランキング作成時の比較に用いられたPlayerData |
 | player_lastquit | 文字列 | 文字列化された最終ログアウト時刻 |
-| player | IPlayer | プレーヤー |
+| player | [IPlayer](#IPlayer) | プレーヤー |
 
 `type`が`playtime`の時は、次のオブジェクトが`data.data`に格納される：
 
