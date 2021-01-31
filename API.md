@@ -66,7 +66,7 @@
 
 ### 参考
 
-http://w4.minecraftserver.jp/api/ranking/player/b66cc3f6-a045-42ad-b4b8-320f20caf140?types=break,build,playtime,vote
+https://ranking-gigantic.seichi.click/api/ranking/player/b66cc3f6-a045-42ad-b4b8-320f20caf140?types=break,build,playtime,vote
 
 # APIの応答で使用されるデータ構造
 
